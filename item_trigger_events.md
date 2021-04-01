@@ -3,10 +3,10 @@ Trigger events will run events depending on the trigger event you use. The follo
 ## Parameters
 ```
 on_use - Will trigger when the player clicks on the item (only works on some items.)
-on_hold - Will trigger when the player holds the item in their mainhand
+on_hold - Will trigger when the player holds the item in their `mainhand`
 on_use_on - Will trigger when the player clicks on a block.
 ```
-[Back to top](#Trigger%20Events)
+[Back to top](#)
 ## Example
 ```jsonc
 {
@@ -15,4 +15,4 @@ on_use_on - Will trigger when the player clicks on a block.
     "on_use_on": {...}
 }
 ```
-[Back to top](#Trigger%20Events)
+[Back to top](#)
