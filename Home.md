@@ -12,7 +12,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [Item Events](item_events "Open `item_events`")
 - [DebugLog](item_debugLog "Open `item_debugLog`")
 - [Durability](item_durability "Open `item_durability`")
-- [Shooter](item_shooter "Open `item_shooter`")
+- [Shooter (Not Added)](item_shooter "Open `item_shooter`")
 - [Inventory](item_Inventory "Open `item_Inventory`")
 - [Create Block](item_create_block "Open `item_create_block`")
 - [New UI](#item_new_ui "Open `item_new_ui`")
