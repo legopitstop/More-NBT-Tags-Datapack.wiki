@@ -9,16 +9,16 @@ Inventory - The root tag.
  ├ inventory_type: (enum) The preset inventory to use. Valid Strings: "chest","hopper"
  ├ display_block: Display a diffrent block inside the minecart.
  | ├ Name: (string) The name and id of the block
- | └ BlockStates: (obj) If the block has optional blockstates you can place them here.
- ├ auto_save: Where to save the containers items to.
- | ├ storage: (enum) storage="item" it will save the containers items onto the selecteditem.
- | ├ save_fillers: (bool) (Not Functional) When false it will attemt to not save the UI items.
- | └ visable: (bool) Show the items via lore when the container isnt open, like shulker boxes.
+ | └ BlockStates: (obj) If the block has optional block states you can place them here.
+ ├ auto_save: Where to save the container items too.
+ | ├ storage: (enum) storage="item" it will save the container's items onto the selecteditem.
+ | ├ save_fillers: (bool) (Not Functional) When false it will attempt to not save the UI items.
+ | └ visable: (bool) Show the items via lore when the container isn't open, like shulker boxes.
  └ filter: (Not Functional) white/blacklisted items that are allowed in the slots.
    ├ whitelist: (string array) Items that are allowed.
    └ blacklist: (string array) Items that are not allowed.
 ```
-[Back to top](#Inventory%20Tags)
+[Back to top](#)
 ## Example
 ```jsonc
 {
@@ -38,4 +38,4 @@ Inventory - The root tag.
     }
 }
 ```
-[Back to top](#Inventory%20Tags)
+[Back to top](#)
