@@ -15,7 +15,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [Shooter (Not Added)](item_shooter "Open `item_shooter`")
 - [Inventory](item_Inventory "Open `item_Inventory`")
 - [Create Block (Not Added)](item_create_block "Open `item_create_block`")
-- [New UI](#item_new_ui "Open `item_new_ui`")
+- [New UI](item_new_ui "Open `item_new_ui`")
 
 [Back to top](#MoreNBT%20Tags%20Wiki)
 ### Entity Tags
