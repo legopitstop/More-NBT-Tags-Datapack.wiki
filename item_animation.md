@@ -1,4 +1,3 @@
-# W.I.P
 Animated `CustomModelData` when held.
 ## Parameters
 ```
