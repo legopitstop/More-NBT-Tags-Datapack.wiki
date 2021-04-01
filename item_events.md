@@ -1,4 +1,4 @@
-These tags are held inside item trigger events. see [Trigger Events](item_trigger_events.md "Open `item_trigger_events.md`").
+These tags are held inside item trigger events. see [Trigger Events](item_trigger_events "Open `item_trigger_events`").
 ## Table Of Contents
 - [Parameters](#Parameters)
 - [Examples](#Examples)
