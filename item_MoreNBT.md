@@ -1,4 +1,3 @@
-# MoreNBT Tags
 This tag is required for all items that use More NBT Tags Datapack. Get the latest format in-game by doing `/function more_nbt:get_current_nbt_format`.
 
 ## Parameters
