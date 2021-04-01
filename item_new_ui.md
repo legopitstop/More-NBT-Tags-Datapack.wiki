@@ -38,7 +38,7 @@ new_ui - The root tag.
  | └ nbt: (string) opt The NBT to apply to this item.
  └ inventory: (Not added) Slots that will act like an inventory. This will contain all the same tags as the `Inventory` tag.
 ```
-[Back to top](#New%20UI%20*(W.I.P)*)
+[Back to top](#)
 ## Example
 This example UI will bring you to the correct or wrong screens. depending on what button you click on the home screen.
 ```jsonc
@@ -170,4 +170,4 @@ This example UI will bring you to the correct or wrong screens. depending on wha
     }
 }
 ```
-[Back to top](#New%20UI%20*(W.I.P)*)
+[Back to top](#)
