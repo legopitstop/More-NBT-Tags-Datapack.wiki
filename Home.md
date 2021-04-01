@@ -17,14 +17,14 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [Create Block (Not Added)](item_create_block "Open `item_create_block`")
 - [New UI (WIP)](item_new_ui "Open `item_new_ui`")
 
-[Back to top](#MoreNBT%20Tags%20Wiki)
+[Back to top](#)
 ### Entity Tags
 - [Entity Tags (Coming Soon!)](entity_tags "Open `entity_tags`")
 
-[Back to top](#MoreNBT%20Tags%20Wiki)
+[Back to top](#)
 ### Block Tags
 No tags for entities have been added yet.
 ### Oher
 - [Examples](examples "Open `examples`")
 
-[Back to top](#MoreNBT%20Tags%20Wiki)
+[Back to top](#)
