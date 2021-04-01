@@ -1,0 +1,1 @@
+© 2021 Legopitstop [Minecraft](https://www.minecraft.net/) is copyright [Mojang AB](https://www.mojang.com/) and is not affiliated with this site. Get the game!
