@@ -6,7 +6,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 ### Item Tags
 - [moreNBT](item_MoreNBT "Open `item_moreNBT`")
 - [damage_tool](item_damage_tool "Open `item_damage_tool`")
-- [animation](item_animation "Open `item_animation`")
+- [animation (WIP)](item_animation "Open `item_animation`")
 - [throwable](item_throwable "Open `item_throwable`")
 - [Trigger Events](item_trigger_events "Open `item_trigger_events`")
 - [Item Events](item_events "Open `item_events`")
