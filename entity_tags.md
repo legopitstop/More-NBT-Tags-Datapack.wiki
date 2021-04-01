@@ -32,7 +32,7 @@ minecraft:entity - The root tag.
          ├ min: (int) The minimum distance
          └ max: (int) The maximum distance
 ```
-[Back to top](#Entity%20Tags)
+[Back to top](#)
 ## Example
 ```jsonc
 {
@@ -79,4 +79,4 @@ minecraft:entity - The root tag.
     }
 }
 ```
-[Back to top](#Entity%20Tags)
+[Back to top](#)
