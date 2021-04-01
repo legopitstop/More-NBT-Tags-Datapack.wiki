@@ -19,7 +19,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 
 [Back to top](#MoreNBT%20Tags%20Wiki)
 ### Entity Tags
-- [Entity Tags](entity_tags "Open `entity_tags`")
+- [Entity Tags (Coming Soon!)](entity_tags "Open `entity_tags`")
 
 [Back to top](#MoreNBT%20Tags%20Wiki)
 ### Block Tags
