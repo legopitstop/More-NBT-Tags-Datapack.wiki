@@ -5,7 +5,7 @@ This tag is required for all items that use More NBT Tags Datapack. Get the late
 moreNBT - The root tag.
  └ nbt_format: (int) The format of the More NBT Datapack Tags.
 ```
-[Back to top](#MoreNBT%20Tags)
+[Back to top](#)
 ## Example
 ```jsonc
 {
@@ -14,4 +14,4 @@ moreNBT - The root tag.
     }
 }
 ```
-[Back to top](#MoreNBT%20Tags)
+[Back to top](#)
