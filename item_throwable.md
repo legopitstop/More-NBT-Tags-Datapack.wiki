@@ -6,7 +6,7 @@ throwable - The root tag.
    ├ entity: (string) The item/entity to throw.
    └ nbt: (array) opt, nbt that the entity has.
 ```
-[Back to top](#Throwable%20Tags)
+[Back to top](#)
 ## Example
 ```jsonc
 {
@@ -18,4 +18,4 @@ throwable - The root tag.
     }
 }
 ```
-[Back to top](#Throwable%20Tags)
+[Back to top](#)
