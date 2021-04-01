@@ -7,54 +7,54 @@ These tags are held inside item trigger events. see [Trigger Events](item_trigge
 ## Parameters
 ```
 add_mob_effect: (obj list) Will give the target the selected effect(s).
- ├ target: (string) The target context to execute agenst.
- ├ effect: (string) the minecraft effect
- └ showIcon: (boolean) When true it wil show the partiles (default: true)
+ ├ target: (string) The target context to execute against.
+ ├ effect: (string) the Minecraft effect
+ └ showIcon: (boolean) When true it will show the particles (default: true)
 
 remove_mob_effect: (obj list) Will remove the target the selected effect(s)
  ├ target: (string) The target context to execute agenst.
  └ effect: (string) the minecraft effect.
 
 die - will kill the target
- └ target: (string) The target context to execute agenst.
+ └ target: (string) The target context to execute against.
 
-transform_item - replace the current held item with the new determined item.
+transform_item - replace the currently held item with the new determined item.
  └ transform: (string) The item ID that will be replaced.
 
 replaceitem - This will copy and move the item to the new selected slot.
- ├ slot: (sting) This is the slot the item will end up in.
- └ replace: (bool) If false it will check to see if their already is an item in that slot. (default: true)
+ ├ slot: (string) This is the slot the item will end up in.
+ └ replace: (bool) If false it will check to see if there already is an item in that slot. (default: true)
 
 merge_data - will apply the data to the item.
- ├ CustomModelData: replaces old tag with one stated in `value`.
+ ├ CustomModelData: replaces the old tag with one stated in `value`.
  | └ value: (int) value it will replace
- ├ Damage: replaces old tag with one stated in `value`.
+ ├ Damage: replaces the old tag with one stated in `value`.
  | └ value: (int) value it will replace
- ├ HideFlags: replaces old tag with one stated in `value`.
+ ├ HideFlags: replaces the old tag with one stated in `value`.
  | └ value: (int) value it will replace
- └ Unbreakable: replaces old tag with one stated in `value`.
+ └ Unbreakable: replaces the old tag with one stated in `value`.
    └ value: (int) value it will replace
 
-show_text - holds text related objects.
+show_text - holds text-related objects.
  ├ clear: clears title, subtitle, and actionbar
  | └ target: (string) The target context to execute against.
- ├ say: says message in chat
+ ├ say: says the message in chat
  | └ text: (string) The message to display.
- ├ tellraw: says formattable message in chat
+ ├ tellraw: says the formattable message in chat
  | ├ target: (string) The target context to execute against.
  | └ raw_text: (string) The JSON Formatted text to show.
- ├ title: text infront of screen
+ ├ title: text in front of a screen
  | ├ target: (string) The target context to execute against.
  | └ raw_text: (string) The JSON Formatted text to show.
- ├ subtitle: text below title
+ ├ subtitle: text below the title
  | ├ target: (string) The target context to execute against.
  | └ raw_text: (string) The JSON Formatted text to show.
- └ actionbar: text above hotbar
+ └ actionbar: text above Hotbar
    ├ target: (string) The target context to execute against.
    └ raw_text: (string) The JSON Formatted text to show.
 
 decrement_stack - removes one item from the stack.
- └ gamemode: (string array) A list of gamemodes that will remove the item. Put "all" for all gamemodes.
+ └ gamemode: (string array) A list of game modes that will remove the item. Put "all" for all game modes.
 
 play_sound - will play the sound.
  ├ target: (string) The target context to execute against.
@@ -77,14 +77,14 @@ score - add, remove, set scores on a scoreboard.
 damage - will deal damage to the target.
  ├ target: (string) The target context to execute against.
  ├ type: (string) The way to apply the damage: "EFFECT", "ARROW".
- └ amount: (int) How many half hearts to apply to target.
+ └ amount: (int) How many half hearts to apply to the target.
 
-reload - will reload the server. It it is a modded server it will run reload confirm.
- └ confirm: (bool) Must be set to true for it to reload server. (default: false)
+reload - will reload the server. If it is a modded server it will run reload confirm.
+ └ confirm: (bool) Must be set to true for it to reload the server. (default: false)
 
 random - will output a random number from the min and max numbers.
- ├ min: (int) The minium number to use. Must be less than max.
- ├ max: (int) The maxium number to use. Must be more than min.
+ ├ min: (int) The minimum number to use. Must be less than max.
+ ├ max: (int) The maximum number to use. Must be more than min.
  └ result: (int) This is the output integer. (SelectedItem.tag.<trigger event>.random.result)
 
 summon - Summon an entity with optional nbt data.
@@ -96,9 +96,9 @@ structure - places a structure
  ├ structure_name: (string) The structure to place. (default: more_nbt:test)
  ├ pos: (int array) The position/ offset of the structure. using the schema [x, y, z] (default:[0,1,0])
  ├ ignoreEntities: (bool) opt place entities that are stored in the structure file. (default: false)
- └ powered: (bool) opt This will make the structure automatcily load when the item is used. if false it will place the structure block. (default: true)
+ └ powered: (bool) opt This will make the structure automatically load when the item is used. if false it will place the structure block. (default: true)
 ```
-[Back to top](#Item%20Event%20Tags%20*(W.I.P)*)
+[Back to top](#)
 ## Experimental Parameters
 ```
 loot - Get the loot from a loot table.
@@ -113,12 +113,11 @@ set_block - Set a block with optional data.
  ├ pos: (int array) Offset on where to place the block
  ├ nbt: (obj array) Nbt data to apply to the block.
  └ blockstate: (string array) block state to apply to the block.
-run_command - (not working) will run the command or 
-commands.
+run_command - (not working) will run the command or commands.
  ├ command: (string) The command to run.
  └ command: (string array) The command to run.
 ```
-[Back to top](#Item%20Event%20Tags%20*(W.I.P)*)
+[Back to top](#)
 ## Examples
 `add_mob_effect`
 ```jsonc
@@ -305,7 +304,7 @@ commands.
     }
 }
 ```
-[Back to top](#Item%20Event%20Tags%20*(W.I.P)*)
+[Back to top](#)
 
 ## Experimetal Examples
 `loot`
@@ -345,4 +344,4 @@ commands.
     }
 }
 ```
-[Back to top](#Item%20Event%20Tags%20*(W.I.P)*)
+[Back to top](#)
