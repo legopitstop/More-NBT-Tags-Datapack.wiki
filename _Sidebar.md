@@ -1,1 +1,1 @@
-# More NBT Tags Datapack
+# [More NBT Tags Datapack](https://github.com/legopitstop/More-NBT-Tags-Datapack/wiki#)
