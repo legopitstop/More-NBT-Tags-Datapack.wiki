@@ -119,7 +119,7 @@ run_command - (not working) will run the command or commands.
 ```
 [Back to top](#)
 ## Examples
-`add_mob_effect`
+### `add_mob_effect`
 ```jsonc
 {
     "add_mob_effect": [
@@ -131,7 +131,7 @@ run_command - (not working) will run the command or commands.
     ]
 }
 ```
-`remove_mob_effect`
+### `remove_mob_effect`
 ```jsonc
 {
     "remove_mob_effect": [
@@ -142,7 +142,7 @@ run_command - (not working) will run the command or commands.
     ]
 }
 ```
-`die`
+### `die`
 ```jsonc
 {
     "die": {
@@ -150,7 +150,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`transform_item`
+### `transform_item`
 ```jsonc
 {
     "transform_item": {
@@ -158,7 +158,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`replaceitem`
+### `replaceitem`
 ```jsonc
 {
     "replaceitem": {
@@ -167,7 +167,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`merge_data`
+### `merge_data`
 ```jsonc
 {
     "merge_data": {
@@ -186,7 +186,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`show_text`
+### `show_text`
 ```jsonc
 {
     "show_text": {
@@ -215,7 +215,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`decrement_stack`
+### `decrement_stack`
 ```jsonc
 {
     "decrement_stack": {
@@ -225,7 +225,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`play_sound`
+### `play_sound`
 ```jsonc
 {
     "play_sound": {
@@ -234,7 +234,42 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`score`
+#### Supported sounds
+| Sound                                    |
+| :--------------------------------------- |
+| minecraft:entity.snowball.throw          |
+| minecraft:entity.egg.throw               |
+| minecraft:entity.arrow.shoot             |
+| minecraft:entity.ender_dragon.shoot      |
+| minecraft:entity.ender_pearl.throw       |
+| minecraft:entity.experience_bottle.throw |
+| minecraft:entity.ender_eye.launch        |
+| minecraft:entity.firework_rocket.launch  |
+| minecraft:entity.llama.spit              |
+| minecraft:entity.wither.shoot            |
+| minecraft:item.firecharge.use            |
+| minecraft:block.chest.close              |
+| minecraft:block.chest.locked             |
+| minecraft:block.chest.open               |
+| minecraft:block.ender_chest.close        |
+| minecraft:block.ender_chest.open         |
+| minecraft:block.barrel.close             |
+| minecraft:block.barrel.open              |
+
+#### Supported Sounds (COMING SOON!)
+| Sound                                    |
+| :--------------------------------------- |
+| minecraft:item.armor.equip_chain         |
+| minecraft:item.armor.equip_diamond       |
+| minecraft:item.armor.equip_elytra        |
+| minecraft:item.armor.equip_generic       |
+| minecraft:item.armor.equip_gold          |
+| minecraft:item.armor.equip_iron          |
+| minecraft:item.armor.equip_leather       |
+| minecraft:item.armor.equip_netherite     |
+| minecraft:item.armor.equip_turtle        |
+
+### `score`
 ```jsonc
 {
     "score": {
@@ -256,7 +291,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`damage`
+### `damage`
 ```jsonc
 {
     "damage": {
@@ -266,7 +301,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`reload`
+### `reload`
 ```jsonc
 {
     "reload": {
@@ -274,7 +309,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`random`
+### `random`
 ```jsonc
 {
     "random": {
@@ -284,7 +319,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`summon`
+### `summon`
 ```jsonc
 {
     "summon": {
@@ -294,7 +329,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`structure`
+### `structure`
 ```jsonc
 {
     "structure": {
@@ -307,7 +342,7 @@ run_command - (not working) will run the command or commands.
 [Back to top](#)
 
 ## Experimetal Examples
-`loot`
+### `loot`
 ```jsonc
 {
     "loot": { // gives the player the loot from loot_tables file.
@@ -325,7 +360,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`set_block`
+### `set_block`
 ```jsonc
 {
     "set_block": {
@@ -336,7 +371,7 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-`run_command`
+### `run_command`
 ```jsonc
 {
     "run_command": {
