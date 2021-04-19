@@ -5,24 +5,24 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 ### Item Tags
 - [moreNBT](item_MoreNBT)
 - [damage_tool](item_damage_tool)
-- [animation (WIP)](item_animation)
+- [animation](item_animation) (W.I.P)
 - [throwable](item_throwable)
 - [Trigger Events](item_trigger_events)
 - [Item Events](item_events)
 - [DebugLog](item_debugLog)
 - [Durability](item_durability)
-- [Shooter (Not Added)](item_shooter)
+- [Shooter](item_shooter) (Not Added)
 - [Inventory](item_Inventory)
 - [BlockTag](item_BlockTag)
-- [New UI (WIP)](item_new_ui)
+- [New UI](item_new_ui) (W.I.P)
 
 [Back to top](#)
 ### Entity Tags
-- [Entity Tags](entity_tags)
+- [Entity Tags](entity_tags) (W.I.P)
 
 [Back to top](#)
 ### Block Tags
-- [Block Tag](block_tags)
+- [Block Tag](block_tags) (W.I.P)
 
 ### Oher
 - [Config](config)
