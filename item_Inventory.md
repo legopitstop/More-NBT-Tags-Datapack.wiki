@@ -1,3 +1,4 @@
+# Inventory
 Inventory to store items and save them.
 ## Parameters
 ```
@@ -7,13 +8,13 @@ Inventory - The root tag.
  ├ inventory_name: (RAW JSON) The text to display inside the container/inventory. Excepts Raw JSON.
  ├ inventory_layout: (enum array) (Not Functional) How to layout the slots. Valid Strings: "inline","center=top","center=bottom","center=middle"
  ├ inventory_type: (enum) The preset inventory to use. Valid Strings: "chest","hopper"
- ├ display_block: Display a diffrent block inside the minecart.
+ ├ display_block: Display a different block inside the minecart.
  | ├ Name: (string) The name and id of the block
  | └ BlockStates: (obj) If the block has optional block states you can place them here.
  ├ auto_save: Where to save the container items too.
- | ├ storage: (enum) storage="item" it will save the container's items onto the selecteditem.
+ | ├ storage: (enum) See #Storage Types for more
  | ├ save_fillers: (bool) (Not Functional) When false it will attempt to not save the UI items.
- | └ visable: (bool) Show the items via lore when the container isn't open, like shulker boxes.
+ | └ visible: (bool) Show the items via lore when the container isn't open, like shulker boxes.
  └ filter: (Not Functional) white/blacklisted items that are allowed in the slots.
    ├ whitelist: (string array) Items that are allowed.
    └ blacklist: (string array) Items that are not allowed.
@@ -38,4 +39,8 @@ Inventory - The root tag.
     }
 }
 ```
+## Storage Types
+- `item` Will save the container's items onto the selected item. 
+- `enderChest` will save your items to your ender chest, There is an issue where if you have your item ender chest open and you add items to your block ender chest it will remove the item. (not multiplayer tested) 
+- `cloud` will save your items to the world, works similar to ender chest but only works with the custom item, Like a global `enderchest`.
 [Back to top](#)
