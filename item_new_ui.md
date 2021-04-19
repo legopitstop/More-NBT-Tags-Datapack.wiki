@@ -1,42 +1,42 @@
-These tags are used directly inside the items tag. when you have the item in your hand it will use the following data to create the UI.
+These tags are used directly inside the item's tag. when you have the item in your hand it will use the following data to create the UI.
 Note that all the tags below are inside the object `"new_ui"."1"`. `1` is the id of the UI currently only 1-10 are supported meaning you can add up to 10 unique UI's.
-Example: `{new_ui:{1:{ <--below data--> }}}`. Note that this will slow the servers TPS when using the item due to how much code that needs to run to create the UI. May create a generator to easly, quickly create UI's.
+Example: `{new_ui:{1:{ <--below data--> }}}`. Note that this will slow the server's TPS when using the item due to how much code needs to run to create the UI. May create a generator to easily, quickly create UI's.
 ## Parameters
 ```
 new_ui - The root tag.
  ├ display: The name for the button that shows up in-game.
- | └ title: (RAW JSON) The title of the UI located at the top. default will use chest translation.
+ | └ title: (RAW JSON) The title of the UI located at the top. the default will use chest translation.
  ├ buttons: A item inside the Inventory that will do stuff when you click on it.
  | ├ name: (RAW JSON) the name that will be on the button when you hover over it.
  | ├ slot: (0-26) What slot the button is located inside the UI.
  | ├ custom_button: opt custom item to use for the button. default button item is minecraft:stone_button
  | | ├ item: (string) Minecraft item to use.
- | | ├ count: (int) The nunber of items to place in that slot.
+ | | ├ count: (int) The number of items to place in that slot.
  | | └ nbt: (string) NBT data to apply to the item
  | └ clickEvent
  |    ├ open_ui: (obj)
  |    | └ id: (int) the id of the UI to open. Must be on the same item.
  |    ├ close_ui: (bool) When set to true it will kick the player from the UI.
- |    └ say: use the players name inside the text.
+ |    └ say: use the player's name inside the text.
  |      └ text: (string) the text to say
  |
  ├ fill_empty: (bool) If set to true it will use a preset item, looks like the background when RP is installed. or you can define your own item.
  ├ fill_empty: (obj) 
  | ├ item: (string) Item's id that will be placed in all the empty slots
- | ├ count: (int) The amount of items to place.
+ | ├ count: (int) The number of items to place.
  | └ nbt: (string) opt The NBT to apply to this item.
  ├ filler: (array obj) Place items to fill unwanted slots in the UI.
  | ├ slots: (int array) Contains all the slot numbers where it will place this item inside the UI.
  | ├ item: (string) Item's id that will be placed in all the empty slots
- | ├ count: (int) The amount of items to place.
+ | ├ count: (int) The number of items to place.
  | └ nbt: (string) opt The NBT to apply to this item.
  ├ icon: Place items to fill unwanted slots in the UI.
  | ├ slots: (int array) Contains all the slot numbers where it will place this item inside the UI.
  | ├ item: (string) Item's id that will be placed in all the empty slots
  | ├ CustomModelData: (int) The CustomModelData tag for the item.
- | ├ count: (int) The amount of items to place.
+ | ├ count: (int) The number of items to place.
  | └ nbt: (string) opt The NBT to apply to this item.
- └ inventory: (Not added) Slots that will act like an inventory. This will contain all the same tags as the `Inventory` tag.
+ └ inventory: (Not added) Slots that will act as an inventory. This will contain all the same tags as the `Inventory` tag.
 ```
 [Back to top](#)
 ## Example
