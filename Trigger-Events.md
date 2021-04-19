@@ -1,4 +1,4 @@
-Trigger events will run events depending on the trigger event you use. The following parameters hold the events that it will run. see [Item Events](item_events "Open `item_events`")
+Trigger events will run events depending on the trigger event you use. The following parameters hold the events that it will run. see [Item Events](Events)
 
 ## Parameters
 ```
