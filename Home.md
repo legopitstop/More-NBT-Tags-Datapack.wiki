@@ -8,7 +8,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [animation](item_animation) (W.I.P)
 - [throwable](item_throwable)
 - [Trigger Events](Trigger%20Events)
-    - [Item Events](Events)
+    - [Events](Events)
 - [DebugLog](item_debugLog)
 - [Durability](item_durability)
 - [Shooter](item_shooter) (Not Added)
