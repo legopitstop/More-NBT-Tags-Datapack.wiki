@@ -3,27 +3,29 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 
 ## **Table Of Contents**
 ### Item Tags
-- [moreNBT](item_MoreNBT "Open `item_moreNBT`")
-- [damage_tool](item_damage_tool "Open `item_damage_tool`")
-- [animation (WIP)](item_animation "Open `item_animation`")
-- [throwable](item_throwable "Open `item_throwable`")
-- [Trigger Events](item_trigger_events "Open `item_trigger_events`")
-- [Item Events](item_events "Open `item_events`")
-- [DebugLog](item_debugLog "Open `item_debugLog`")
-- [Durability](item_durability "Open `item_durability`")
-- [Shooter (Not Added)](item_shooter "Open `item_shooter`")
-- [Inventory](item_Inventory "Open `item_Inventory`")
-- [Create Block (Not Added)](item_create_block "Open `item_create_block`")
-- [New UI (WIP)](item_new_ui "Open `item_new_ui`")
+- [moreNBT](item_MoreNBT)
+- [damage_tool](item_damage_tool)
+- [animation (WIP)](item_animation)
+- [throwable](item_throwable)
+- [Trigger Events](item_trigger_events)
+- [Item Events](item_events)
+- [DebugLog](item_debugLog)
+- [Durability](item_durability)
+- [Shooter (Not Added)](item_shooter)
+- [Inventory](item_Inventory)
+- [BlockTag](item_block_tag)
+- [New UI (WIP)](item_new_ui)
 
 [Back to top](#)
 ### Entity Tags
-- [Entity Tags (Coming Soon!)](entity_tags "Open `entity_tags`")
+- [Entity Tags](entity_tags)
 
 [Back to top](#)
 ### Block Tags
-No tags for entities have been added yet.
+- [Block Tag](block_tags)
+
 ### Oher
-- [Examples](examples "Open `examples`")
+- [Config](config)
+- [Examples](examples)
 
 [Back to top](#)
