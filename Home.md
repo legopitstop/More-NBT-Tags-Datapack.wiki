@@ -13,7 +13,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [Durability](item_durability)
 - [Shooter (Not Added)](item_shooter)
 - [Inventory](item_Inventory)
-- [BlockTag](item_block_tag)
+- [BlockTag](item_BlockTag)
 - [New UI (WIP)](item_new_ui)
 
 [Back to top](#)
