@@ -1,3 +1,4 @@
+# item_events
 These tags are held inside item trigger events. see [Trigger Events](item_trigger_events "Open `item_trigger_events`").
 ## Table Of Contents
 - [Parameters](#Parameters)
@@ -6,6 +7,9 @@ These tags are held inside item trigger events. see [Trigger Events](item_trigge
 - [Experimental Examples](#Experimetal%20Examples)
 ## Parameters
 ```
+cooldown: (obj) Only for `on_use` trigger. Will have a cooldown to prevent spamming
+ └ value: (int) The amount of delay/cooldown. in ticks (sec * 20 = ticks)
+
 add_mob_effect: (obj list) Will give the target the selected effect(s).
  ├ target: (string) The target context to execute against.
  ├ effect: (string) the Minecraft effect
@@ -21,9 +25,14 @@ die - will kill the target
 transform_item - replace the currently held item with the new determined item.
  └ transform: (string) The item ID that will be replaced.
 
-replaceitem - This will copy and move the item to the new selected slot.
- ├ slot: (string) This is the slot the item will end up in.
- └ replace: (bool) If false it will check to see if there already is an item in that slot. (default: true)
+item - This will copy and move the item to the new selected slot.
+ ├ type: (enum) The type of entity to execute at. `block` or `entity`
+ ├ slot: (enum) The slot to execute at. `container.<0-26>`, `armor.<head|chest|legs|feet>`, or `weapon.<mainhand|offhand>`
+ ├ pos: [x, y, z] type=block. The location of the block. Only supports [0,-1,0]
+ └ copy: Copy data from a source.
+   ├ type: (enum) The type of entity to copy from. `block` or `entity`
+   ├ pos: [x, y, z] type=block. The location of the block. Only supports [0,-1,0]
+   └ slot: (enum) The slot to copy from. `container.<0-26>`, `armor.<head|chest|legs|feet>`, or `weapon.<mainhand|offhand>`
 
 merge_data - will apply the data to the item.
  ├ CustomModelData: replaces the old tag with one stated in `value`.
@@ -54,7 +63,7 @@ show_text - holds text-related objects.
    └ raw_text: (string) The JSON Formatted text to show.
 
 decrement_stack - removes one item from the stack.
- └ gamemode: (string array) A list of game modes that will remove the item. Put "all" for all game modes.
+ └ ignore_game_mode: (boolean) If true  (default: false)
 
 play_sound - will play the sound.
  ├ target: (string) The target context to execute against.
@@ -158,12 +167,30 @@ run_command - (not working) will run the command or commands.
     }
 }
 ```
-### `replaceitem`
+### `item`
 ```jsonc
 {
-    "replaceitem": {
-        "slot": "armor.head",
-        "replace": false
+    "item":{
+        "type":"entity",
+        "slot":"armor.head",
+        "copy":{
+            "type":"entity",
+            "slot":"weapon.mainhand"
+        }
+    }
+}
+```
+```jsonc
+{
+    "item":{
+        "type":"block",
+        "pos": [0, -1, 0],
+        "slot":"container.0",
+        "copy":{
+            "type":"block",
+            "pos": [0, -1, 0],
+            "slot":"container.0"
+        }
     }
 }
 ```
@@ -219,9 +246,7 @@ run_command - (not working) will run the command or commands.
 ```jsonc
 {
     "decrement_stack": {
-        "gamemode": [
-            "survival"
-        ]
+        "ignore_game_mode": true
     }
 }
 ```
