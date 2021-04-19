@@ -1,4 +1,3 @@
-# item_events
 These tags are held inside item trigger events. see [Trigger Events](item_trigger_events "Open `item_trigger_events`").
 ## Table Of Contents
 - [Parameters](#Parameters)
