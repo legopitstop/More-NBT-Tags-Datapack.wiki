@@ -8,13 +8,14 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [animation](item_animation) (W.I.P)
 - [throwable](item_throwable)
 - [Trigger Events](item_trigger_events)
-- [Item Events](item_events)
+    - [Item Events](item_events)
 - [DebugLog](item_debugLog)
 - [Durability](item_durability)
 - [Shooter](item_shooter) (Not Added)
 - [Inventory](item_Inventory)
 - [BlockTag](item_BlockTag)
 - [New UI](item_new_ui) (W.I.P)
+- [Simple](item_simple)
 
 [Back to top](#)
 ### Entity Tags
