@@ -7,7 +7,7 @@ minecraft:entity - The root tag.
  └ triggers: (array obj)
    ├ conditions: (enum list) A list of conditions that are formatted similar to Bedrock Editions MoLang view all valid conditions
    ├ events: (obj) The events to run. See Item Events
-   └ type: The type of trigger. They all must start with the minecraft namespace, incase if other packs want to add their own. the list of types and their additional tags are below.
+   └ type: The type of trigger. They all must start with the Minecraft namespace, in case if other packs want to add their own. the list of types and their additional tags are below.
      ├ item_in_inventory: item that is in inventory
      | ├ slot: (int) The slot number to execute at.
      | ├ count: (int) the number of items in this slot.
