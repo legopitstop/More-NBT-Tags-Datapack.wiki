@@ -27,6 +27,6 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 
 ### Oher
 - [Config](config)
-- [Examples](examples)
+- [Examples](Examples)
 
 [Back to top](#)
