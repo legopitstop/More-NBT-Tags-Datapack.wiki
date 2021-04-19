@@ -128,6 +128,14 @@ run_command - (not working) will run the command or commands.
 ```
 [Back to top](#)
 ## Examples
+### `cooldown`
+```jsonc
+{
+    "cooldown": {
+        "value": 20
+    }
+}
+```
 ### `add_mob_effect`
 ```jsonc
 {
