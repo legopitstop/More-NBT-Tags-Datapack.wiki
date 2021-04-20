@@ -8,6 +8,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [animation](item_animation) (W.I.P)
 - [throwable](item_throwable)
 - [Trigger Events](Trigger%20Events)
+    - [Conditions](Conditions)
     - [Events](Events)
 - [DebugLog](item_debugLog)
 - [Durability](item_durability)
@@ -16,6 +17,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 - [BlockTag](item_BlockTag) (W.I.P)
 - [New UI](item_new_ui) (W.I.P)
 - [Simple](item_simple)
+- [Food](item_food)
 
 [Back to top](#)
 ### Entity Tags
@@ -27,7 +29,6 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 
 ### Oher
 - [Config](config)
-- [Conditions](Conditions)
 - [Examples](Examples)
 
 [Back to top](#)
