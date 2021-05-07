@@ -27,7 +27,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 ### Block Tags
 - [Block Tag](block_tags) (W.I.P)
 
-### Oher
+### Other
 - [Config](config)
 - [Examples](Examples)
 
