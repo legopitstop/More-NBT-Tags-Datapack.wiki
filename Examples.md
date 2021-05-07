@@ -25,7 +25,7 @@ give @p paper{moreNBT:{nbt_format:"IgnoreFormatOverride"},new_ui:{1:{display:{ti
 ```
 [Back to top](#)
 #### NBT (in JSON format)
-```json
+```jsonc
 {
     "moreNBT": {
         "nbt_format": "IgnoreFormatOverride"
@@ -133,7 +133,7 @@ function more_nbt:example_items/carrot_thrower
 give @p carrot_on_a_stick{moreNBT:{nbt_format:"IgnoreFormatOverride"},display:{Name:'{"text":"Carrot Thrower","italic":false}',Lore:['{"text":"Right click to shoot stacks of carrots.","italic":false}']},damage_tool:{amount:1,break_sound:1b,disappears:1b},durability:{max_durability:9,display:{type:"customDurability",value:'{"translate":"Shots Left"}'}},throwable:{ammunition:{physics:1b,entity:"minecraft:item",nbt:[{Item:{Count:16b,id:"minecraft:carrot"}}]}},on_use:{play_sound:{target:"this",sound:"minecraft:entity.snowball.throw"}}}
 ```
 #### NBT (in JSON format)
-```json
+```jsonc
 {
     // custom
     "moreNBT": {
@@ -198,7 +198,7 @@ function more_nbt:example_items/sea_treasure_loot
 give @p carrot_on_a_stick{moreNBT:{nbt_format:"IgnoreFormatOverride"},display:{Name:'{"text":"Sea Treasure Loot","italic":false}',Lore:['{"translate":"Click \'%s\' to open crate","italic":false,"with":[{"keybind":"key.use"}]}']},on_use:{loot:{target:"give",source:"loot",table:"minecraft:chests/shipwreck_treasure"},play_sound:{target:"this",sound:"minecraft:block.chest.open"},decrement_stack:{}}
 ```
 #### NBT (in JSON format)
-```json
+```jsonc
 {
     // custom
     "moreNBT": {
@@ -240,7 +240,7 @@ function more_nbt:example_items/custom_block
 give @p armor_stand{moreNBT:{nbt_format:"IgnoreFormatOverride"},BlockTag:{id:"more_nbt:custom_block",material:"minecraft:slime_block",components:{on_break:{show_text:{tellraw:{target:"this",raw_text:'{"text":"asd"}'}},decrement_stack:{ignore_game_mode:true}}},loot:{ignore_gamemode:true,type:"minecraft:this"}}}
 ```
 #### NBT (in JSON format)
-```json
+```jsonc
 {
     // custom
     "moreNBT": {
@@ -291,7 +291,7 @@ give @p potion{moreNBT:{nbt_format:"IgnoreFormatOverride"},CustomPotionColor:167
 ```
 #### NBT (in JSON format)
 Glow berries
-```json
+```jsonc
 {
     // custom
     "moreNBT": {
@@ -317,7 +317,7 @@ Glow berries
 }
 ```
 Milk carton
-```json
+```jsoncc
 {
     // custom
     "moreNBT": {
@@ -356,7 +356,7 @@ function more_nbt:example_items/pocket_ender_chest
 give @p ender_chest{display:{Name:'{"text":"Pocket Ender Chest","italic":false}',Lore:['{"text":"Hold to summon pocket ender chest.","italic":false}']},moreNBT:{nbt_format:"IgnoreFormatOverride"},Inventory:{inventory_name:'{"translate":"container.enderchest"}',display_block:{Name:"minecraft:ender_chest"},can_be_siphoned_from:false,inventory_type:"chest",auto_save:{storage:"enderChest"}}}
 ```
 #### NBT (in JSON format)
-```json
+```jsonc
 {
     // vanilla
     "display": {
