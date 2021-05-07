@@ -1,4 +1,3 @@
-# Inventory
 Inventory to store items and save them.
 ## Parameters
 ```
@@ -40,8 +39,8 @@ Inventory - The root tag.
 }
 ```
 ## Storage Types
-- `item` Will save the container's items onto the selected item. 
-- `enderChest` will save your items to your ender chest, There is an issue where if you have your item ender chest open and you add items to your block ender chest it will remove the item. (not multiplayer tested) 
-- `cloud` will save your items to the world, works similar to ender chest but only works with the custom item, Like a global `enderchest`.
+- `item` Will save the container's items onto the selected item. `/data get entity @s SelectedItem.tag.items[]`
+- `enderChest` will save your items to your ender chest, There is an issue where if you have your item ender chest open and you add items to your block ender chest it will remove the item. (not multiplayer tested) `/data get entity @s EnderItems[]`
+- `cloud` will save your items to the world, works similar to ender chest but only works with the custom item, Like a global `enderchest`. `data get storage morenbt:cloud Items[]`
 
 [Back to top](#)
