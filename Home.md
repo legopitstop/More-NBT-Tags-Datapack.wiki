@@ -3,7 +3,7 @@ This wiki contains all the added custom nbt. Everything inside this wiki is free
 
 ## **Table Of Contents**
 ### Item Tags
-- [moreNBT](item_MoreNBT)
+- [moreNBT](item_MoreNBT) (needed if you use custom nbt)
 - [damage_tool](item_damage_tool)
 - [animation](item_animation) (W.I.P)
 - [throwable](item_throwable)
